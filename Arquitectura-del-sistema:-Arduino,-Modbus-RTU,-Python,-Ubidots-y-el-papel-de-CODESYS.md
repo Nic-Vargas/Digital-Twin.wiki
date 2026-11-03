@@ -846,7 +846,7 @@ condición inválida.<o:p></o:p></p>
 
 <p class=MsoNormal><b><img width="899" height="1599" alt="WhatsApp Image 2026-10-01 at 20 29 47" src="https://github.com/user-attachments/assets/2560d813-e637-4673-b062-2e09bb151fe6" /></b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 3. Prototipo físico del sistema de control de
+<p class=MsoNormal><i>Figura 1. Prototipo físico del sistema de control de
 nivel de tanque. Fuente: elaboración propia.</i><o:p></o:p></p>
 
 <p class=MsoNormal><b>5.2. Asignación de entradas y salidas<o:p></o:p></b></p>
@@ -884,7 +884,7 @@ las órdenes de activación y desactivación podían transmitirse correctamente.
 
 <p class=MsoNormal><b><img width="564" height="431" alt="image" src="https://github.com/user-attachments/assets/237d9962-d43a-44ce-b32a-3c9b2ea3fe0d" /></b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 7. Validación de lectura de registros Modbus RTU
+<p class=MsoNormal><i>Figura 2. Validación de lectura de registros Modbus RTU
 mediante QModMaster. Fuente: elaboración propia.</i><o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
@@ -904,7 +904,7 @@ de automatización.<o:p></o:p></p>
 <p class=MsoNormal><b><img width="810" height="633" alt="image" src="https://github.com/user-attachments/assets/fd1a66d5-84d1-40f2-b579-22029b28de1a" /> 
 </b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 9. Interfaz HMI del tanque desarrollada en
+<p class=MsoNormal><i>Figura 3. Interfaz HMI del tanque desarrollada en
 CODESYS. Fuente: elaboración propia.</i><o:p></o:p></p>
 
 <p class=MsoNormal><b>7.2. Intento de integración directa<o:p></o:p></b></p>
@@ -967,7 +967,7 @@ Arduino o actualizar el nivel simulado.<o:p></o:p></p>
 
 <p class=MsoNormal><b><img width="305" height="223" alt="image" src="https://github.com/user-attachments/assets/fb33bc07-9ad6-405b-b0a6-7adee7c52c83" /></b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 11. Ejecución del programa de integración y
+<p class=MsoNormal><i>Figura 4. Ejecución del programa de integración y
 lectura de estados físicos y virtuales. Fuente: elaboración propia.</i><o:p></o:p></p>
 
 <p class=MsoNormal><b>8.3. Optimización de comunicación con Ubidots<o:p></o:p></b></p>
