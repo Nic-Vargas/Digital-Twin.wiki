@@ -881,7 +881,7 @@ señal específica, diferenciándolas de los estados operativos normales.<o:p></
 
 <p class=MsoNormal><b><img width="1162" height="583" alt="image" src="https://github.com/user-attachments/assets/3e9af6bf-9782-4894-b1ab-f2b10aff6c78" /></b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 17. Validación del nivel correcto mediante los
+<p class=MsoNormal><i>Figura 5. Validación del nivel correcto mediante los
 sensores físicos y el indicador luminoso correspondiente. Fuente: elaboración
 propia.</i><o:p></o:p></p>
 
@@ -907,7 +907,7 @@ nivel sin cambiar los interruptores físicos.<o:p></o:p></p>
 
 <p class=MsoNormal><b><img width="1163" height="538" alt="image" src="https://github.com/user-attachments/assets/50315c9f-b0f7-4045-b690-abe8db38354b" /></b><o:p></o:p></p>
 
-<p class=MsoNormal><i>Figura 18. Validación del cálculo y publicación del nivel
+<p class=MsoNormal><i>Figura 6. Validación del cálculo y publicación del nivel
 virtual del tanque. Fuente: elaboración propia.</i><o:p></o:p></p>
 
 <div class=MsoNormal align=center style='text-align:center'>
